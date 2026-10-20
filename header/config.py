@@ -15,10 +15,20 @@ RX = 2
 GRID_W = COLS * PITCH - GAP
 GRID_H = ROWS * PITCH - GAP
 OX = (W - GRID_W) / 2
-# Hug the grid. GitHub strips CSS margin, so height — not empty canvas —
-# is what sits the snake near the README top and the stack under it.
-OY = 10
-H = OY + GRID_H + 8
+# platane/snk parts: head largest, tail smallest, extra-round. Size is fixed;
+# disappearing is opacity only. Declared here so the canvas can fit the head
+# when the snake walks the 1-cell halo (GitHub <img> clips the SVG box).
+SNAKE_PARTS = (
+    ("s0", 14.4, 4.5),
+    ("s1", 12.3, 4.1),
+    ("s2", 10.8, 3.6),
+    ("s3", 9.9, 3.3),
+)
+_HEAD = SNAKE_PARTS[0][1]
+# ceil(pitch + how far the head hangs past a 12px cell)
+HALO_PAD = int(PITCH + (_HEAD - SIZE) / 2.0 + 0.999)
+OY = HALO_PAD
+H = OY + GRID_H + HALO_PAD
 
 # Empty cells use GitHub contribution colors. Fill stays see-through so
 # the type reads; the lattice comes from a quiet stroke, not a card.
@@ -58,15 +68,6 @@ GAP = 0.2
 HOLD_S = 3.2
 CUBE_HOLD = 0.08
 REST = 0.88
-
-# platane/snk parts: head largest, tail smallest, extra-round. Size is fixed;
-# disappearing is opacity only.
-SNAKE_PARTS = (
-    ("s0", 14.4, 4.5),
-    ("s1", 12.3, 4.1),
-    ("s2", 10.8, 3.6),
-    ("s3", 9.9, 3.3),
-)
 
 
 def cell_exists(c, r):

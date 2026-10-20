@@ -134,6 +134,18 @@ class RenderTests(unittest.TestCase):
         self.assertIn('fill="%s"' % C.SNAKE, svg)
         self.assertTrue(svg.startswith("<svg"))
         self.assertGreaterEqual(svg.count("<rect"), 50)
+        self.assertIn('height="%d"' % C.H, svg)
+
+    def test_halo_snake_head_fits_in_canvas(self):
+        head = C.SNAKE_PARTS[0][1]
+        off = (C.SIZE - head) / 2.0
+        for c, r in ((0, -1), (0, C.ROWS), (C.COLS - 1, -1), (C.COLS - 1, C.ROWS)):
+            x = C.OX + c * C.PITCH + off
+            y = C.OY + r * C.PITCH + off
+            self.assertGreaterEqual(y, 0, msg="top clip at %s" % ((c, r),))
+            self.assertLessEqual(y + head, C.H, msg="bottom clip at %s" % ((c, r),))
+            self.assertGreaterEqual(x, -0.05)
+            self.assertLessEqual(x + head, C.W + 0.05)
 
 
 if __name__ == "__main__":

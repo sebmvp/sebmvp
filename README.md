@@ -1,6 +1,6 @@
 <p>
   <img src="assets/profile-header.svg" width="880" alt="hi there! welcome to seb's portfolio" /><br>
-  <img src="assets/stack-line.svg" alt="$ stack    python · sql · postgresql · excel · docker" height="20" />
+  <img src="assets/stack-line.svg" alt="$ stack    python · sql · postgresql · docker" height="20" />
 </p>
 
 ## Selected work
