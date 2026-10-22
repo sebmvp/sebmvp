@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" role="img" aria-label="Commerce Data Platform — validated ingest, warehouse trust, business tools">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" role="img" aria-label="Commerce Data Platform — a link between SEC filings and a company record, or a written refusal">
   <rect width="420" height="120" rx="8" fill="#0c0b12"/>
   <rect width="420" height="120" rx="8" fill="none" stroke="#2c2838" stroke-width="1"/>
 
-  <text x="22" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8a8498" letter-spacing="1.6">DATA PLATFORM</text>
+  <text x="22" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8a8498" letter-spacing="1.6">SEC · GLEIF</text>
   <text x="22" y="58" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600" fill="#f2f0f7">Commerce Data Platform</text>
-  <text x="22" y="80" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#8a8498">validated ingest · warehouse trust · business tools</text>
+  <text x="22" y="80" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#8a8498">a link, or a written refusal</text>
 
-  <g fill="#8b5cf6" transform="translate(318, 36)">
-    <rect x="0" y="4" width="72" height="8" rx="1" opacity="0.35"/>
-    <rect x="0" y="18" width="72" height="8" rx="1" opacity="0.55"/>
-    <rect x="0" y="32" width="72" height="8" rx="1" opacity="0.75"/>
-    <rect x="0" y="46" width="72" height="8" rx="1"/>
+  <g transform="translate(318, 44)" fill="none" stroke="#8b5cf6" stroke-width="1.4">
+    <circle cx="8" cy="16" r="6"/>
+    <circle cx="64" cy="16" r="6"/>
+    <line x1="16" y1="16" x2="34" y2="16"/>
+    <line x1="40" y1="16" x2="56" y2="16" stroke-dasharray="2.5 2.5"/>
   </g>
 </svg>

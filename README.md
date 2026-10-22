@@ -6,7 +6,7 @@
 ## Selected work
 
 <a href="https://github.com/sebmvp/commerce-data-platform">
-  <img src="assets/card-commerce.svg" alt="Commerce Data Platform — validated ingest, warehouse trust, business tools" width="420"/>
+  <img src="assets/card-commerce.svg" alt="Commerce Data Platform — a link between SEC filings and a company record, or a written refusal" width="420"/>
 </a>
 <a href="https://github.com/sebmvp/enterprise-rag-data-pipeline">
   <img src="assets/card-harpak.svg" alt="Enterprise RAG Data Pipeline — metadata normalization, entity resolution, provenance" width="420"/>
@@ -15,7 +15,7 @@
   <img src="assets/card-macro.svg" alt="Macro Stress & Asset Behavior — gold vs. bitcoin as safe havens under market stress" width="420"/>
 </a>
 
-**[Commerce Data Platform](https://github.com/sebmvp/commerce-data-platform)** — resale operations data into a PostgreSQL warehouse you can replay. Replay-safe ingest, quarantine, reconciliation, context engine, and an operator workspace over explicit metrics.
+**[Commerce Data Platform](https://github.com/sebmvp/commerce-data-platform)** — rebuilding the warehouse around one job: last night's SEC filings attached to a GLEIF company record, or a written refusal. The ingest audit, quarantine, and hash-skip stay. The resale workspace does not.
 
 **[Enterprise RAG Data Pipeline](https://github.com/sebmvp/enterprise-rag-data-pipeline)** — Harpak-ULMA internship case study. I owned the offline side: inconsistent documents and equipment metadata into structured, validated records with provenance. Not the production retrieval app.
 
