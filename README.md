@@ -16,7 +16,7 @@
 
 **[Macro Stress & Asset Behavior](https://github.com/sebmvp/macro-asset-stress-modeling).** CompSci 390B research. Gold is a conditional safe haven. Bitcoin is not digital gold. I worked on model design, training, evaluation, and comparison.
 
-Some of my work, especially projects completed in C++ and Python coursework, is kept private for academic integrity reasons, so please contact me if you'd like to see additional projects.
+Python and TypeScript coursework stays private for academic integrity. The Harpak records behind the sanitized case study, and the BigQuery ingestion I am helping stand up at CTP so a vendor connector is not the system of record, are not mine to publish. Contact me if you want to walk through them.
 
 <p align="center">
   <a href="mailto:sebavaspim@gmail.com"><img src="assets/icon-email.svg" height="28" alt="Email Seb" /></a>&nbsp;&nbsp;
