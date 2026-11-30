@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" role="img" aria-label="Operation Lost and Found — fusion host and operator dashboard, Team 10">
+  <rect width="420" height="120" rx="8" fill="#0c0b12"/>
+  <rect width="420" height="120" rx="8" fill="none" stroke="#2c2838" stroke-width="1"/>
+
+  <text x="22" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8a8498" letter-spacing="1.6">CODE METAL · TEAM 10</text>
+  <text x="22" y="58" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#f2f0f7">Operation Lost and Found</text>
+  <text x="22" y="80" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#8a8498">fusion host · operator dashboard</text>
+
+  <g transform="translate(334, 36)" fill="none" stroke="#8b5cf6" stroke-width="1.4" stroke-linecap="round">
+    <line x1="8" y1="28" x2="30" y2="12"/>
+    <line x1="30" y1="12" x2="52" y2="28"/>
+    <line x1="8" y1="28" x2="52" y2="28"/>
+    <circle cx="8" cy="28" r="4.5" fill="#0c0b12"/>
+    <circle cx="30" cy="12" r="4.5" fill="#0c0b12"/>
+    <circle cx="52" cy="28" r="4.5" fill="#0c0b12"/>
+  </g>
+</svg>
