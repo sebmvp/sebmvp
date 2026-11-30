@@ -5,10 +5,10 @@
 
 ## Selected work
 
-<a href="https://github.com/sebmvp/b4usign"><img src="assets/card-b4usign.svg" alt="Before You Sign — the right folio, or a refusal" width="420"/></a><a href="https://github.com/CodeMetalForge-Hackathon/Team-10-Operation-Lost-and-Found"><img src="assets/card-lost-found.svg" alt="Operation Lost and Found — fusion host and operator dashboard, Team 10" width="420"/></a><br>
+<a href="https://github.com/sebmvp/b4usign"><img src="assets/card-b4usign.svg" alt="b4usign — the right folio, or a refusal" width="420"/></a><a href="https://github.com/CodeMetalForge-Hackathon/Team-10-Operation-Lost-and-Found"><img src="assets/card-lost-found.svg" alt="Operation Lost and Found — fusion host and operator dashboard, Team 10" width="420"/></a><br>
 <a href="https://github.com/sebmvp/enterprise-rag-data-pipeline"><img src="assets/card-harpak.svg" alt="Enterprise RAG Data Pipeline — sanitized Harpak-ULMA case study, no company code or customer data" width="420"/></a><a href="https://github.com/sebmvp/macro-asset-stress-modeling"><img src="assets/card-macro.svg" alt="Macro Stress and Asset Behavior — gold vs bitcoin under market stress" width="420"/></a>
 
-**[Before You Sign](https://github.com/sebmvp/b4usign).** A briefing for a Miami-Dade property before you rent or buy. It finds the official folio, shows the public records that belong to that folio, and leaves out the ones that do not. Not a listing site, not a safety score, and not a legal opinion.
+**[b4usign](https://github.com/sebmvp/b4usign).** A briefing for a Miami-Dade property before you rent or buy. It finds the official folio, shows the public records that belong to that folio, and leaves out the ones that do not. Not a listing site, not a safety score, and not a legal opinion.
 
 **[Operation Lost and Found](https://github.com/CodeMetalForge-Hackathon/Team-10-Operation-Lost-and-Found).** Code Metal Forge 2026, Team 10. I built the fusion-host ingest and the operator dashboard: gateway JSON in, state and replay out, positions not invented. Firmware, the camera mosaic, and the TAK overlay are the team's.
 
